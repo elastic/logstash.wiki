@@ -1,3 +1,4 @@
+## log4j
 My personal favorite: Multiline for log4j
 
     filter {
@@ -14,7 +15,7 @@ This is cheating which should last until 2099 as it looks for lines beginning wi
 Here are the associated grok lines for log4j (defaults): http://pastebin.com/n8DuaMeQ
 Sorry, they don't paste well here.  Too many escapes.
 
-==ColdFusion Recipe==
+## ColdFusion Recipe
 
 This recipe is a rough draft for a CF 8 environment, though I believe it works just fine for v9.
 Take note that there are two different log formats we need to deal with: cfserver.log, and the rest.
@@ -64,3 +65,5 @@ CFSERVER %{CFSERVERTIME} %{WORD:severity} %{DATA:application} %{GREEDYDATA:messa
     what => "previous"
   }
 </pre>
+
+More to come!
