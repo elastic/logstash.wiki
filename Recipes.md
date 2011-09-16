@@ -43,11 +43,10 @@ I am using the monolithic JAR in this example, and we must specify a patterns_di
 
 /etc/logstash/patterns/cfusion:
 <pre>
-CFTIME "%{DATE_US:date}","%{TIME:time}"
 CFSERVERTIME_OTHER %{MONTHNUM:month}/%{MONTHDAY:day} %{TIME:time}
 CFSERVERTIME %{TIMESTAMP_ISO8601:timestamp8601}|%{CFSERVERTIME_OTHER:timestamp}
 
-CFUSION %{QS:severity},%{QS:threadid},%{CFTIME},%{QS:application}?,%{QS:message}
+CFUSION %{QS:severity},%{QS:threadid},"%{DATE_US:date}","%{TIME:time}",%{QS:application}?,%{QS:message}
 CFSERVER %{CFSERVERTIME} %{WORD:severity} %{DATA:application} %{GREEDYDATA:message}
 </pre>
 
