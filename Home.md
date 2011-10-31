@@ -1,4 +1,4 @@
 Learn about logstash here: <http://logstash.net>
 
-* [FAQ](Faq) - Frequently Asked Questions
-* [Common logstash recipes](Recipes)
+* [FAQ](wiki/Faq) - Frequently Asked Questions
+* [Common logstash recipes](wiki/Recipes)
