@@ -35,3 +35,6 @@ output {
 }
 ```
 In this case, our primary storage is ElasticSearch. However, we have a CLI application where users can "tail" the log stream. Since AMQP is not our primary transport, we set `durable` and `persistent` to false.
+
+There is a Ruby based script that looks related posted as a Gist.
+[Ruby CLI Gist](https://gist.github.com/1388077/3a574c9db93571adf734bac00e7be6073d200dcd)
