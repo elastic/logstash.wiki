@@ -1,11 +1,9 @@
 ### Use fewer indices
-* 10:59 < kimchy> first, if I am not mistaken, logstash uses daily rollover indices, with the default number of shards ES assigns to an index, which is 5, this is, most times, too many shards for too little
-*           data, so either moving to a longer rolling cycle (weekly rolling with 5 shards) or smaller number of shards (1 shard for a daily rolling index)
+* 10:59 < kimchy> first, if I am not mistaken, logstash uses daily rollover indices, with the default number of shards ES assigns to an index, which is 5, this is, most times, too many shards for too little data, so either moving to a longer rolling cycle (weekly rolling with 5 shards) or smaller number of shards (1 shard for a daily rolling index)
 * 11:00 < kimchy> this will help with size, because of the nature of how an inverted index works, and the fact that each shard is its own inverted index (a Lucene index)
 
 ### Optimize Old Indices
-* 11:05 < kimchy> also, each index that you are "done" with, optimize it, note, just calling optimize will not do much, you need to specify the number of segments to optimize down to, I suggest using 
-*           max_num_segments with a value of 2 or 3 (http://www.elasticsearch.org/guide/reference/api/admin-indices-optimize.html)
+* 11:05 < kimchy> also, each index that you are "done" with, optimize it, note, just calling optimize will not do much, you need to specify the number of segments to optimize down to, I suggest using max_num_segments with a value of 2 or 3 (http://www.elasticsearch.org/guide/reference/api/admin-indices-optimize.html)
 * 11:06 < kimchy> this optimize proces will be IO heavy, so try and do it on "quiet" times if you can
 * 11:22 < kimchy> optimize call: https://gist.github.com/1556171
 
