@@ -7,6 +7,8 @@
 * 11:06 < kimchy> this optimize proces will be IO heavy, so try and do it on "quiet" times if you can
 * 11:22 < kimchy> optimize call: https://gist.github.com/1556171
 
+-- Example daily cron script: https://gist.github.com/1561224
+
 ### Compress _source
 * 11:00 < kimchy> compressing source in the mapping
 * 11:10 < kimchy> _source compression I mentioned, you can easily do that by setting an index tempalte on a mapping named _default_, which matches all logstash indices
