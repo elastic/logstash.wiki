@@ -8,3 +8,6 @@ This place is meant as a way for the community to document tricks, tips, common 
 * Common logstash [[Recipes]]
 * [[AMQP Tips]]
 * [[Building and running logstash from source]]
+
+Optimization
+* [[Elasticsearch Storage Optimization]]
