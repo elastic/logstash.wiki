@@ -1,4 +1,4 @@
-# summary logstash's internal message format
+# logstash's internal message format
 ## logstash internal message format
 
 logstash uses json, for now, internally for all message shipping. It looks like this:
