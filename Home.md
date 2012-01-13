@@ -9,3 +9,4 @@ This place is meant as a way for the community to document tricks, tips, common 
 * [[AMQP Tips]]
 * [[Building and running logstash from source]]
 * [[Elasticsearch Storage Optimization]]
+* [[FieldsInAMessage]]
