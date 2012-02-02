@@ -1,10 +1,10 @@
 _I've seen this come up on the IRC channel quite a few times so I thought it deserved a wiki entry_
 
 # Prerequisites
-- Sun Java 6 JDK (don't try this with openjdk)
-- JRuby version that matches what logstash uses (You can get this from the top of the `Makefile`
+- Java 6 (Sun or OpenJDK)
 
 # Building logstash from source
+
 It is very easy to build logstash from source (though it's much slower to test this way).
 
 Since I frequently fork projects, I like to keep the original in a different directory. I typically follow the same pattern as github does for naming - `author-project`. 
@@ -16,11 +16,12 @@ $ cd logstash-logstash
 At this point you have two options. If you're testing custom changes, it's much quicker to run from the source than build a new jar file.
 
 ## Building a new jar file
+
 Jordan has been kind enough to provide a (now fixed) Makefile that goes through all the heavy lifting. It should just work out-of-the-box but if it doesn't, please open a ticket. It should not matter but previously I saw issues when attempting to do the build while jruby was my default ruby. It's best if that's not the case. You don't need JRuby to build the jar.
 
 ```
 $ cd logstash-logstash
-$ make
+$ make jar
 ```
 
 At this point lots of stuff will happen. The general flow of the process that happens is this:
@@ -36,7 +37,16 @@ At this point lots of stuff will happen. The general flow of the process that ha
 - Runs a build to create the final jar file
 - Final jar is in build/logstash-<version>-monolithic.jar
 
+## Building a rubygem
+
+From the root of the source tree, run
+
+    make gem
+
+Then you can 'gem install' that gem.
+
 ## Running from source
+
 However, depending on your machine specs, building a jar can take a while. It's quicker to test running from source.
 
 To do this, you'll need to have jruby installed. The best way to do this is install [rvm](http://rvm.beginrescueend.com) and then run:
