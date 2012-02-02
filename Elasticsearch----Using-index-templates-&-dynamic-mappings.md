@@ -26,3 +26,5 @@ To do interesting facet searches on your logs. [Facet search example](http://www
 
 **Explanation**  
 We are PUTting a template (foo ) that will apply to all logstash-* indices. Change if you use a different convention for naming your indices. For the *root object type* - which is the type that you see in logstash ( for inputs, outputs ), in this example, linux-syslog, we are defining a *dynamic* template because these fields are not known beforehand and are dynamically mapped. This dynamic template (template_1) uses path_match to apply this to all @fields which you have structured using grok ( for eg., SYSLOGBASE, SYSLOGPROG etc. ), and are of type "string"  ( that's what the dynamic fields are set to by default ) set to be not analyzed. This enables you to do facet searches.  
+
+The type is matches on is `linux-syslog`, but it can be applied to all mapping types by setting it to `_default_`.
