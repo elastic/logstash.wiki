@@ -1,4 +1,4 @@
-Some tips for shipping your logs back via AMPQ.
+Some tips for shipping your logs back via AMQP.
 
 ## Setting up SSL
 
