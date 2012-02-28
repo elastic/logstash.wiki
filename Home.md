@@ -12,3 +12,4 @@ This place is meant as a way for the community to document tricks, tips, common 
 * [Elasticsearch - Using index templates & dynamic mappings for facet search](https://github.com/logstash/logstash/wiki/Elasticsearch----Using-index-templates-&-dynamic-mappings)
 * [[FieldsInAMessage]]
 * [[Plugin Status]]
+* [[Juggernaut]]
