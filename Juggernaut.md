@@ -1,6 +1,7 @@
 From the Juggernaut page (https://github.com/maccman/juggernaut), Juggernaut is a "Realtime server push with node.js, WebSockets and Comet".  For practical purposes this means that Juggernaut provides a way to stream data to web applications even if the browser does not support WebSockets.  Juggernaut is a server which runs in node.js and listens for messages from a Redis queue.  It then forwards those messages to any subscribed clients.
 
 It supports the following protocols:
+
 * WebSocket
 * Adobe Flash Socket
 * ActiveX HTMLFile (IE)
