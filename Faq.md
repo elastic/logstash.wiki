@@ -4,11 +4,11 @@
 
 Some options:
 
-* [Kiwi Syslog Forwarder](http://www.solarwinds.com/downloads/)
-* [Snare](http://www.intersectalliance.com/projects/BackLogNT/)
 * [AmqpJsonAppender (log4net)](http://github.com/HakanL/AmqpJsonAppender/)
+* [Kiwi Syslog Forwarder](http://www.solarwinds.com/downloads/)
 * [OSSEC] (http://www.ossec.net/)
-
+* [Snare](http://www.intersectalliance.com/projects/BackLogNT/)
+* [Splunk Universal Forwarder] (http://www.splunk.com/download/universalforwarder)
 
 ## Why does wildcard search only work on lowercase content?
 
@@ -27,4 +27,3 @@ and then use that on the fields you need:
 ```
 
 [Link to LOGSTASH-235 in Jira for more details](http://logstash.jira.com/browse/LOGSTASH-235)
-
