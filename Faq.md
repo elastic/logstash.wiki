@@ -6,6 +6,7 @@ Some options:
 
 * [AmqpJsonAppender (log4net)](http://github.com/HakanL/AmqpJsonAppender/)
 * [Kiwi Syslog Forwarder](http://www.solarwinds.com/downloads/)
+* [nxlog] (http://nxlog-ce.sourceforge.net/)
 * [OSSEC] (http://www.ossec.net/)
 * [Snare](http://www.intersectalliance.com/projects/BackLogNT/)
 * [Splunk Universal Forwarder] (http://www.splunk.com/download/universalforwarder)
