@@ -21,6 +21,7 @@
 * 11:13 < kimchy> if you don't mind explicitly stating which fields to search on, you can disable that as well
 * 11:13 < kimchy> like @message:something
 * 11:15 < kimchy> here is a template mapping that disables _all: https://gist.github.com/1556146
+* In elasticsearch 0.19, if _all is disabled, you can set a different field to be the global "default" search field (maybe @message) by setting `index.query.default_field` to `@message` in the config (or in an index template matching the `logstash` indices.
 
 ### Make sure no fields are duplicated
 * 11:14 < kimchy> also, make sure no duplicate fields indexed, like @message and message, each field is inverted on its own
