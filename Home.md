@@ -11,6 +11,6 @@ This place is meant as a way for the community to document tricks, tips, common 
 * [[Elasticsearch Storage Optimization]]
 * [Elasticsearch - Using index templates & dynamic mappings for facet search](https://github.com/logstash/logstash/wiki/Elasticsearch----Using-index-templates-&-dynamic-mappings)
 * [[Testing your Grok patterns (  logstash 1.1.0 and above )]]
-* [[Fieldsinamessage]]
+* [[FieldsInAMessage]]
 * [[Plugin Status]]
 * [[Juggernaut]]
