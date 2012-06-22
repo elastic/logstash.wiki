@@ -28,4 +28,4 @@
 
 ### Full Example
 
-See this [full example of an index template](https://gist.github.com/2970285) that includes all of the suggestions above.
+See this [full example of a logstash index template](https://gist.github.com/2970285) that includes all of the suggestions above.
