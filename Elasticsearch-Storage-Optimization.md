@@ -25,3 +25,7 @@
 
 ### Make sure no fields are duplicated
 * 11:14 < kimchy> also, make sure no duplicate fields indexed, like @message and message, each field is inverted on its own
+
+### Full Example
+
+See this [full example of an index template](https://gist.github.com/2970285) that includes all of the suggestions above.
