@@ -9,7 +9,13 @@
 
 -- Example daily cron script: https://gist.github.com/1561224
 
+Note, in 0.19.5 and above, optimization (or merging in general) can now be throttled (bytes per second). See Store throttling for more details: http://www.elasticsearch.org/guide/reference/index-modules/store.html. This allows to reduce the load of optimize calls or merging on a system.
+
+### Store Compression
+In 0.19.7 and above, a better compression mechanism is implemented, with compression blocks across fields (http://www.elasticsearch.org/guide/reference/index-modules/store.html). Use that for compression.
+
 ### Compress _source
+If using 0.19.7 and above, use Store compression
 * 11:00 < kimchy> compressing source in the mapping
 * 11:10 < kimchy> _source compression I mentioned, you can easily do that by setting an index tempalte on a mapping named _default_, which matches all logstash indices
 * 11:11 < kimchy> here is a sample on setting compression on _source for all: https://gist.github.com/1556130
