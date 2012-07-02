@@ -6,7 +6,7 @@ This place is meant as a way for the community to document tricks, tips, common 
 
 * [[FAQ]] - Frequently Asked Questions
 * Common logstash [[Recipes]]
-* [[AMQP 0.9.1 Tips]]
+* [[AMQP Tips]]
 * [AMQP 1.0 Plugins](http://www.swiftmq.com/developers/howto_logstash_amqp10/index.html)
 * [[Building and running logstash from source]]
 * [[Elasticsearch Storage Optimization]]
