@@ -1,7 +1,7 @@
 _I've seen this come up on the IRC channel quite a few times so I thought it deserved a wiki entry_
 
 # Prerequisites
-- Java 6 (Sun or OpenJDK)
+- Java 6 or 7 (Sun or OpenJDK)
 
 # Building logstash from source
 
