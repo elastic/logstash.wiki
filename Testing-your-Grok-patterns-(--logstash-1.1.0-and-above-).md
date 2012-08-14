@@ -1,4 +1,4 @@
-Since grok was re-written in ruby, you can directly interact with grok objects from irb. In the following irb session, the environment is jruby-1.6.5 ( in 1.9 mode ) under rvm and jls-grok version 0.9.6
+Since grok was re-written in ruby, you can directly interact with grok objects from irb. In the following irb session, the environment is jruby-1.6.5 ( in 1.9 mode ) under rvm and jls-grok version 0.9.6. You'll first need to install the gem with "gem install jls-grok".
 
     alcy@ub1104:~$ irb
     jruby-1.6.5 :001 > require 'grok-pure'
