@@ -21,6 +21,7 @@ Jordan has been kind enough to provide a (now fixed) Makefile that goes through 
 
 ```
 $ cd logstash-logstash
+$ git checkout v1.1.0
 $ make jar
 ```
 
