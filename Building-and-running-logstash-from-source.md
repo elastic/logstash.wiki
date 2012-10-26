@@ -55,6 +55,8 @@ To do this, you'll need to have jruby installed. The best way to do this is inst
 The first command installs jruby. The second command makes jruby your current ruby and also creates a new gemset for it.
 The reason for creating the gemset is because logstash installs a boatload of gems (for all the different inputs and outputs).
 
+Note that if you have previously made a jar, you will need to remove the bundle that this creates for the following steps to succeed. If needed, run `rm -r .bundle vendor`
+
 Install bundler (this will be the only gem you need):
 `gem install bundler --no-ri --no-rdoc`
 then
