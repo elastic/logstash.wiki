@@ -19,6 +19,8 @@ If you're using ruby, you can play with the LogStash::Event class.
       "@message": "the original plain-text message"
     } 
 
+The timestamp is in ISO8601: http://en.wikipedia.org/wiki/ISO_8601
+
 Example:
 
     % irb -rubygems
