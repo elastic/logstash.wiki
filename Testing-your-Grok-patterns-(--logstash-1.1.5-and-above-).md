@@ -2,9 +2,11 @@
 
 You can write tests now for your logstash configs:
 
+You can find examples in the '[spec](https://github.com/logstash/logstash/tree/master/spec)' directory, such as this example for parsing apache logs:
+
 https://github.com/logstash/logstash/blob/master/spec/examples/parse-apache-logs.rb
 
-Basically:
+Here's a basic stub:
 
 ```
 require "test_utils"
@@ -32,4 +34,3 @@ Save it as something.rb, then you can run the test with the 'rspec' command in l
 Finished in 0.066 seconds
 3 examples, 0 failures
 ```
-
