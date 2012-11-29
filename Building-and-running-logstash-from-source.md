@@ -33,7 +33,7 @@ At this point lots of stuff will happen. The general flow of the process that ha
 - Downloads ElasticSearch
 - Pulls jars out of ElasticSearch source
 - Runs JRuby to install the bundler gem
-- Does a bundle install to `vendor/bundle`
+- Does a gem install to `vendor/bundle`
 - Extracts the contents of any third-party jar files (from gems or things like ElasticSearch)
 - Runs a build to create the final jar file
 - Final jar is in build/logstash-<version>-monolithic.jar
@@ -57,10 +57,7 @@ The reason for creating the gemset is because logstash installs a boatload of ge
 
 Note that if you have previously made a jar, you will need to remove the bundle that this creates for the following steps to succeed. If needed, run `rm -r .bundle vendor`
 
-Install bundler (this will be the only gem you need):
-`gem install bundler --no-ri --no-rdoc`
-then
-`bundle install`
+`GEM_HOME=./vendor/bundle/jruby/1.9/ GEM_PATH= ruby gembag.rb`
 
 Once bundler is done pretending to be Maven, let's create a quick test file:
 
@@ -71,7 +68,7 @@ output { stdout { debug => true }}
 and save it as logstash.conf
 
 Now run the following:
-`bundle exec ruby --1.9 bin/logstash -f logstash.conf`
+`bin/logstash -f logstash.conf`
 
 It will appear as if nothing is happening. Type something and you should see a pretty print of the JSON format of your message:
 
@@ -99,7 +96,7 @@ output { stdout { debug => true } elasticsearch { embedded => true } }
 ```
 
 Now start logstash up again (with minor debug output):
-`bundle exec ruby --1.9 bin/logstash -f logstash.conf -v`
+`bin/logstash -f logstash.conf -v`
 
 You should see something along the lines of this in the output:
 ```
@@ -116,7 +113,7 @@ Open a new terminal and change to the source directory. We'll need to "activate"
 
 Now run the following to start the web interface:
 
-`bundle exec ruby --1.9 bin/logstash-web --backend "elasticsearch://localhost:9300/"`
+`bin/logstash-web --backend "elasticsearch://localhost:9300/"`
 
 But that won't work. Here's the thing. ElasticSearch has two protocols it supports. One is the HTTP interface on port 9200. The other is a Java-only protocol called `Transport` on 9300. Unfortunately, logstash doesn't start the embedded ES server with 9300 enabled. You have two options here. 
 
