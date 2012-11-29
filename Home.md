@@ -16,7 +16,7 @@ If you have questions, the mailing list (logstash-users@googlegroups.com) or the
 * [[Building and running logstash from source]]
 * [[Elasticsearch Storage Optimization]]
 * [Elasticsearch - Using index templates & dynamic mappings for facet search](https://github.com/logstash/logstash/wiki/Elasticsearch----Using-index-templates-&-dynamic-mappings)
-* [[Testing your Grok patterns (  logstash 1.1.0 and above )]]
+* [[Testing your filters]]
 * [[logstash's internal message format]]
 * [[Plugin Status]]
 * [[Juggernaut]]
