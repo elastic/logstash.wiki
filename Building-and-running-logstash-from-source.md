@@ -68,7 +68,7 @@ output { stdout { debug => true }}
 and save it as logstash.conf
 
 Now run the following:
-`bin/logstash -f logstash.conf`
+`bin/logstash agent -f logstash.conf`
 
 It will appear as if nothing is happening. Type something and you should see a pretty print of the JSON format of your message:
 
