@@ -51,10 +51,10 @@ Then you can 'gem install' that gem.
 However, depending on your machine specs, building a jar can take a while. It's quicker to test running from source.
 
 To do this, you'll need to have jruby installed. The best way to do this is install [rvm](http://rvm.beginrescueend.com) and then run:
-`rvm install jruby-1.6.5 && rvm use jruby@logstash --create`
-The first command installs jruby. The second command makes jruby your current ruby and also creates a new gemset for it.
-The reason for creating the gemset is because logstash installs a boatload of gems (for all the different inputs and outputs).
-
+`rvm install jruby-1.6.5 && rvm use jruby-1.6.5@logstash --create`
+The first command installs jruby. The second command makes jruby 1.6.5 your current ruby and also creates a new gemset for it.
+The reason for creating the gemset is because logstash installs a boatload of gems (for all the different inputs and outputs).  Do this with:
+`bundle install`
 Note that if you have previously made a jar, you will need to remove the bundle that this creates for the following steps to succeed. If needed, run `rm -r .bundle vendor`
 
 `GEM_HOME=./vendor/bundle/jruby/1.9/ GEM_PATH= ruby gembag.rb`
@@ -68,9 +68,9 @@ output { stdout { debug => true }}
 and save it as logstash.conf
 
 Now run the following:
-`bin/logstash agent -f logstash.conf`
+`ruby --1.9 bin/logstash agent -f logstash.conf`
 
-It will appear as if nothing is happening. Type something and you should see a pretty print of the JSON format of your message:
+It will appear as if nothing is happening for a number of seconds (depending on your system.)  Type something and you should see a pretty print of the JSON format of your message:
 
 ```json
 {
