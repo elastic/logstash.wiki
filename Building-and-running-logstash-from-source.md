@@ -109,7 +109,7 @@ So now we need to test the web interface. Remember when I said that the jar file
 
 Open a new terminal and change to the source directory. We'll need to "activate" our jruby install:
 
-`rvm use jruby@logstash`
+`rvm use jruby-1.6.5@logstash`
 
 Now run the following to start the web interface:
 
