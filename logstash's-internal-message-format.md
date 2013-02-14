@@ -1,4 +1,7 @@
 # logstash's internal message format
+
+NOTE: THIS FORMAT IS CHANGING SOON - https://logstash.jira.com/browse/LOGSTASH-675
+
 ## logstash internal message format
 
 logstash uses json, for now, internally for all message shipping. It looks like this:
