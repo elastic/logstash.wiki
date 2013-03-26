@@ -1,0 +1,1 @@
+%{URIPATH}(?:%{URIPARAM})*
