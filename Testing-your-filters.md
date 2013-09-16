@@ -14,9 +14,9 @@ require "test_utils"
 describe "apache common log format" do
   extend LogStash::RSpec
 
-  config <<-CONFIG
+  config %q{
     # Your logstash filter config here
-  CONFIG
+  }
 
   sample "some sample log event here" do
     # Here, 'subject' is the event. You can make assertions about it.
