@@ -1,3 +1,4 @@
+```
 input {
   file {
     path => "/var/log/netscaler/tomcat/tomcat-csd-deu-1_promutuel_local.log"
@@ -18,3 +19,4 @@ output {
     debug => true
   }
 }
+```
