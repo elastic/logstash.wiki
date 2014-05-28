@@ -9,4 +9,4 @@ If you have questions, the mailing list (logstash-users@googlegroups.com) or the
 * [[ERRATA]] - Version Errata
 * [[FAQ]] - Frequently Asked Questions
 * [[Tips]] - Tips on how to get things working
-* [[Plugins]] - Pages to help with plugins
+* [[Plugins]] - Pages to help with plugins configuration
