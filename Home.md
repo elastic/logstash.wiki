@@ -1,11 +1,5 @@
 Learn about logstash here: <http://logstash.net>
 
-# THIS WIKI IS DEPRECATED
-
-Please contribute content to http://cookbook.logstash.net/ instead! (http://github.com/logstash/cookbook/)
-
-# END DEPRECATION NOTICE
-
 If you have questions, the mailing list (logstash-users@googlegroups.com) or the IRC channel (#logstash on irc.freenode.org) are good places to ask!
 
 
