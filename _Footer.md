@@ -1,0 +1,1 @@
+Hello! I'm your friendly footer. If you're actually reading this, I'm impressed.
