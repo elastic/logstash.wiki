@@ -1,4 +1,4 @@
-# Recepies
+# Recipes
 
 Cookin' up some logs!
 
