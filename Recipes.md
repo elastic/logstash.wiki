@@ -2,7 +2,7 @@
 
 Cookin' up some logs!
 
-* [[recipes:logging from puppet]] with json
-* [[recipes:logging from apache]] with json
+* [[Recipes:Logging from Puppet]] with json
+* [[Recipes:Logging from Apache]] with json
 
 ## Add more Recipes above here...
