@@ -2,9 +2,9 @@
 
 You can write tests now for your logstash configs:
 
-You can find examples in the '[spec](https://github.com/logstash/logstash/tree/master/spec)' directory, such as this example for parsing apache logs:
+You can find examples in the '[spec](https://github.com/elasticsearch/logstash/tree/master/spec)' directory, such as this example for parsing apache logs:
 
-https://github.com/logstash/logstash/blob/master/spec/examples/parse-apache-logs.rb
+https://github.com/elasticsearch/logstash/blob/master/spec/examples/parse-apache-logs.rb
 
 Here's a basic stub:
 
