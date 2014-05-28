@@ -1,3 +1,3 @@
 # Tips
 
-* [[Testing your filters]]
+* [[Tips:Testing your filters]]
