@@ -25,10 +25,10 @@ describe "apache common log format" do
 end
 ```
 
-Save it as something.rb, then you can run the test with the 'rspec' command in logstash:
+Save it as something.rb, then you can run the test with the 'rspec' command in logstash (substituting your own spec file for the one below):
 
 ```
-% java -jar logstash.jar rspec spec/examples/parse-apache-logs.rb
+% bin/logstash rspec spec/examples/parse-apache-logs.rb
 ...
 
 Finished in 0.066 seconds
