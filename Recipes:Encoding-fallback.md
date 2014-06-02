@@ -20,7 +20,7 @@ The `kv` plugin is wise to only accept UTF-8 strings, but if you are not certain
       }
       # if its not UTF-8 encoded, we force encoding from ISO-8859-1 to UTF-8:
       ruby {
-         code => 'if ! event["http_request_querystr_decoded"].valid_encoding? ;  event["http_request_querystr_decoded"].encode!("UTF-8","ISO-8859-1") ; end'
+         code => 'if ! event["http_request_querystr_decoded"].valid_encoding? ;  event["http_request_querystr_decoded"] = event["http_request_querystr_decoded"].encode("UTF-8", "ISO-8859-1", :invalid => :replace, :undef => :replace ) ; end'
       }
       kv {
         field_split => "&?"
