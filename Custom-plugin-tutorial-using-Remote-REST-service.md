@@ -1,3 +1,5 @@
+**Please make corrections and changes as necessary.**
+
 Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections. At the end of this page is the Grok filter used to parse a Atlassian Stash Auth log.
 
 Obviously comment your custom plugin.
