@@ -14,7 +14,7 @@ Obviously comment your custom plugin.
 6  #
 ```
 
-All custom plugins require the following two 'require' lines.
+All custom plugins require the following two `require` lines.
 ```ruby
 7  require "logstash/filters/base"
 8  require "logstash/namespace"
@@ -64,9 +64,9 @@ See Official [Extending Logstash Doc](http://logstash.net/docs/1.4.2/extending/)
 
 The actual plugin class is defined below and is a subclass of `LogStash::Filters::Base` as denoted by the `<` symbol on line 45.
 
-You must name your plugin using the config_name parameter as shown on line 47.
+You must name your plugin using the `config_name` parameter as shown on line 47.
 
-A milestone is also required, and it is suggested by logstash to use milestone 1 as shown on line 48. [Logstash Milestone Doc](http://logstash.net/docs/1.4.2/plugin-milestones)
+A milestone is also required, and it is suggested by logstash to use `milestone 1` as shown on line 48. [Logstash Milestone Doc](http://logstash.net/docs/1.4.2/plugin-milestones)
 ```ruby
 45 class LogStash::Filters::Crowd < LogStash::Filters::Base
 46
@@ -104,9 +104,9 @@ It is also advisable to include comments above each config item as shown below.
 68  config :timeout, :validate => :number, :default => 2
 ```
 
-The first method is called 'register', it sets up additional required modules, and initiates objects that can be used for the lifetime of the logstash process. The 'resource' variable below is defined as an instance variable. When you start logstash your plugin is loaded one time and stays in memory for the entire time that logstash is running. This could be minutes, days, or months.
+The first method is called `register`, it sets up additional required modules, and initiates objects that can be used for the lifetime of the logstash process. The `resource` variable below is defined as an instance variable. When you start logstash your plugin is loaded one time and stays in memory for the entire time that logstash is running. This could be minutes, days, or months.
 
-In the example below I created the RestClient object and assigned it to the '@resource' class variable on line 73. I did this in the 'register' method instead of the 'filter' method which is called every time a new event is received from logstash. If it was in the 'event' method a new RestClient object would need to be created every time.
+In the example below I created the RestClient object and assigned it to the `@resource` class variable on line 73. I did this in the `register` method instead of the `filter` method which is called every time a new event is received from logstash. If it was in the `event` method a new RestClient object would need to be created every time.
 ```ruby
 69 public
 70  def register
@@ -119,23 +119,23 @@ In the example below I created the RestClient object and assigned it to the '@re
 77 end
 ```
 
-The next method is called 'filter' which has one input argument called ['event'](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/event.rb). This is where logstash hands the raw event to the plugin. Previously the plugin was setup a.k.a initialized, but not used. This is the place where it is actually used. When inspecting the logstash event you get logstashevent, not very meaningful. According to logstash documentation a logstash event is just a hash with some added features. [Click here to view the code for event.rb](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/event.rb).
+The next method is called `filter` which has one input argument called [event](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/event.rb). This is where logstash hands the raw event to the plugin. Previously the plugin was setup a.k.a initialized, but not used. This is the place where it is actually used. When inspecting the logstash event you get logstashevent, not very meaningful. According to logstash documentation a logstash event is just a hash with some added features. [Click here to view the code for event.rb](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/event.rb).
 
 First we check if an actual event was received, if not than exit on line 80.
 
-Then we check to see if the event hash passed from logstash includes a key that matches our value for the variable username_field on line 81. Remember earlier we set our config to include an item that said username_field = "user1". If the event came through but did not include a user1 field in the hash, then this event would fail the Atlassian Crowd REST call. So we skip the REST call and exit the plugin if it's missing.
+Then we check to see if the event hash passed from logstash includes a key that matches our value for the variable `username_field` on line 81. Remember earlier we set our config to include an item that said `username_field = "user1"`. If the event came through but did not include a `user1` field in the hash, then this event would fail the Atlassian Crowd REST call. So we skip the REST call and exit the plugin if it's missing.
 
-On line 82 we lookup the value stored in the event username_field, and assign it to the username local variable.
+On line 82 we lookup the value stored in the event `username_field`, and assign it to the `username` local variable.
 
-We now have the opportunity to set some unique parameters of the @Resource object that will be different each time the object is used. For example on line 83 we assign the RestResource a parameter of username with the value obtained on line 82.
+We now have the opportunity to set some unique parameters of the `@resource` object that will be different each time the object is used. For example on line 83 we assign the RestResource a parameter of username with the value obtained on line 82.
 
-Line 84 sends the response which is a string in JSON format to the JSON parse method, which then returns a ruby hash and assigns it to responseHash.
+Line 84 sends the response which is a string in JSON format to the JSON parse method, which then returns a ruby hash and assigns it to `responseHash`.
 
-Line 85 extracts the value for the hash key "email" from responseHash and assigns it to the local variable 'email'.
+Line 85 extracts the value for the hash key `"email"` from `responseHash` and assigns it to the local variable `'email'`.
 
-Line 86 updates the logstash event originally passed into the filter with a new Key called 'email' and assigns the Value from the local email variable.
+Line 86 updates the logstash event originally passed into the filter with a new Key called `'email'` and assigns the Value from the local `email` variable.
 
-Finally the result is returned to logstash in the form of a filter_matched method that accepts the new event on line 87. [Click here for the filter_matched method code](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/filters/base.rb).
+Finally the result is returned to logstash in the form of a `filter_matched` method that accepts the new event on line 87. [Click here for the filter_matched method code](https://github.com/elasticsearch/logstash/blob/master/lib/logstash/filters/base.rb).
 ```ruby
 78 public
 79   def filter(event)
