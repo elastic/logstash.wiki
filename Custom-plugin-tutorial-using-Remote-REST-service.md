@@ -1,6 +1,8 @@
 **Please make corrections and changes as necessary.**
 
-Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections. At the end of this page is the Grok filter used to parse a Atlassian Stash Auth log.
+Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections. 
+
+At the end of this page is the Grok filter used to parse a Atlassian Stash Auth log.
 
 Obviously comment your custom plugin.
 ```ruby
@@ -60,7 +62,7 @@ Provide an example of how to call / use this plugin from the logstash.conf file.
 
 See Official [Extending Logstash Doc](http://logstash.net/docs/1.4.2/extending/) for up to date changes.
 
-The actual plugin class is defined below and is a subclass of LogStash::Filters::Base as denoted by the < symbol on line 45.
+The actual plugin class is defined below and is a subclass of `LogStash::Filters::Base` as denoted by the `<` symbol on line 45.
 
 You must name your plugin using the config_name parameter as shown on line 47.
 
