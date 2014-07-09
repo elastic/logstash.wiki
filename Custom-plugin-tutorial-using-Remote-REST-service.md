@@ -1,4 +1,4 @@
-Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections.
+Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections. At the end of this page is the Grok filter used to parse a Atlassian Stash Auth log.
 
 Obviously comment your custom plugin.
 ```ruby
@@ -146,4 +146,9 @@ Finally the result is returned to logstash in the form of a filter_matched metho
 88     end 
 89   end
 90 end
+```
+
+Custom Grok filter for Atlassian Stash Auth Log.
+```
+STASH_CAPTCHA %{IP:proxy},%{IP:client} \| %{WORD:error} \| %{WORD:user1} \| %{INT:epoch_time} \| %{WORD:user2} \| (?<error>{%{QS}:%{QS},%{QS}:"For security reasons you must answer a CAPTCHA question."}) \| %{INT:minuteinday}x%{INT:reqnumsincerestart}x%{INT:concurrentreqs} \| %{DATA:something}
 ```
