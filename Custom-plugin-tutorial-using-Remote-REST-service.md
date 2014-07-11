@@ -1,5 +1,7 @@
 **Please make corrections and changes as necessary.**
 
+[See Part 1 of this tutorial for Overview of why I am doing this, and logstash config blocks.](https://github.com/elasticsearch/logstash/wiki/Logstash-custom-filter-plugin-for-Atlassian-Crowd-Auth-Log-Part-1)
+
 Below is a breakdown of a logstash custom filter. It is meant to be read as one Ruby class, with comments separating the sections. 
 
 At the end of this page is the Grok filter used to parse a Atlassian Stash Auth log.
