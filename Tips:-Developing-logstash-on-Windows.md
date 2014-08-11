@@ -1,4 +1,4 @@
-When you develop Logstash inputs, outputs, codecs or filters on Windows there are a few things you need to be aware of. By default, you cannot build packages or run tests against the codebase on Windows.
+When you develop Logstash inputs, outputs, codecs or filters on Windows there are a few things you need to be aware of. You cannot build packages or run tests against the codebase on Windows without these additional steps.
 
 ## Prerequisites
 To get everything running on Windows, you need to download a few tools.
